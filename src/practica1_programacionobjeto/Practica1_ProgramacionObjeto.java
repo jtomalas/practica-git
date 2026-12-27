@@ -16,9 +16,10 @@ public class Practica1_ProgramacionObjeto {
     public static void main(String[] args) {
         // TODO code application logic here
         Estudiante a1 = new Estudiante ();
-        a1.nombre="Sofia";
-        a1.apellido="Ostaiza";
+        a1.nombre="Juan";
+        a1.apellido="Tomala";
         a1.cedula= 123456;
+        a1.carrera= "Tecnologia de la Informacion";
         a1.imprimir();
         
           Estudiante a2 = new Estudiante ();
@@ -28,8 +29,8 @@ public class Practica1_ProgramacionObjeto {
         a2.imprimir();
         
           Estudiante a3 = new Estudiante ();
-        a3.nombre="Sofia";
-        a3.apellido="Ostaiza";
+        a3.nombre="Nerly";
+        a3.apellido="Zambrano";
         a3.cedula= 123456;
         a3.imprimir();
         
