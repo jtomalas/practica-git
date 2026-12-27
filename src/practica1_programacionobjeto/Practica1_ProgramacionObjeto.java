@@ -21,11 +21,7 @@ public class Practica1_ProgramacionObjeto {
         a1.cedula= 123456;
         a1.imprimir();
         
-        Estudiante a2 = new Estudiante();
-        a2.nombre="Juan";
-        a2.apellido="Tomala";
-        a2.cedula= 245087611;
-        a2.imprimir();
+        
         
         Maestro m1 = new Maestro();
         m1.nombre= "Mario";
