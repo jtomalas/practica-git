@@ -13,10 +13,29 @@ public class Estudiante {
     String apellido; 
     int cedula; 
     String carrera; 
-    /*Estudiante(String nombre, String apellido){
+    /*Constructor Vacio*/
+    Estudiante(){
+        
+    }
+    /*Constructor Nombre-Apellido*/
+    Estudiante(String nombre, String apellido){
         this.nombre=nombre;
         this.apellido=apellido;  
-    }*/
+    }
+    /*Constructor nombre-apellido-cedula*/
+     Estudiante(String nombre, String apellido, int cedula){
+        this.nombre=nombre;
+        this.apellido=apellido;
+        this.cedula=cedula;
+     }
+    /*Constructor Completo*/
+    Estudiante(String nombre, String apellido, int cedula, String carrera){
+        this.nombre=nombre;
+        this.apellido=apellido;
+        this.cedula=cedula;
+        this.carrera=carrera;
+    }
+    /*Estructura para la presentacion de resultados*/
     public void imprimir (){
         System.out.println("Nombre: " + nombre);
         System.out.println( "Apellido: "+ apellido);
