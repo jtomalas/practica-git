@@ -21,6 +21,7 @@ public class Practica1_ProgramacionObjeto {
         a1.apellido="Tomala";
         a1.cedula= 123456;
         a1.carrera= "Tecnologia de la Informacion";
+        a1.semestre = "Cuarto semestre";
         a1.imprimir();
         System.out.println("-------- Objeto 2--------");
           Estudiante a2 = new Estudiante ();
@@ -39,7 +40,8 @@ public class Practica1_ProgramacionObjeto {
         a4.imprimir();
         
         System.out.println("-------- Objeto 5--------");
-        Estudiante a5 = new Estudiante ("Yulian","Cedeno",97463457,"Tecnologias de la Informacion");
+        Estudiante a5 = new Estudiante ("Yulian","Cedeno",97463457,"Tecnologias de la Informacion",
+                "Quinto semestre");
         a5.imprimir();
         
         
