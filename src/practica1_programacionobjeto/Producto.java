@@ -7,11 +7,17 @@ package practica1_programacionobjeto;
 /**
  *
  * @author juan_
- */
-public class Producto {
+**/
+    public class Producto {
     private String nombre;
     private double precio;
     private int stock;
+
+    public Producto(String nombre, double precio, int stock) {
+        this.nombre = nombre;
+        setPrecio(precio);   // el constructor reutiliza la validación
+        setStock(stock);
+    }
 
     public String getNombre() {
         return nombre;
