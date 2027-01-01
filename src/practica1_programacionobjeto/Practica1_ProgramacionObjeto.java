@@ -52,19 +52,21 @@ public class Practica1_ProgramacionObjeto {
         m1.imprimir();
         
         
-        
-        
+      System.out.print("\n\n\n\n\n\n");
         System.out.println("----------------- PRACTICA 2----------");
-        Producto p1 = new Producto("Teclado", 15.50, 20);
+        System.out.println("--OBJETO 1----");
+        System.out.print("\n\n");
+        Producto p1 = new Producto("Teclado", 15.50,20);
         Producto p2 = new Producto("Mouse", 8.75, 35);
+           p1.mostrarInformacion();
 
-        p1.mostrarInformacion();
+        System.out.println("--OBJETO 2----");
         p2.mostrarInformacion();
 
-        // Intento de guardar un dato inválido
-        p1.setPrecio(10);
+        // En este apartado se realiza una prueba con dato invalido
+        p1.setPrecio(-3.25);
         p1.mostrarInformacion();
     
     }
-    
+        
 }
