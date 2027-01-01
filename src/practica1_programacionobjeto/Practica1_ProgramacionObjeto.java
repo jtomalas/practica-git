@@ -50,6 +50,21 @@ public class Practica1_ProgramacionObjeto {
         m1.nombre= "Mario";
         m1.telefono = "0972461837";
         m1.imprimir();
+        
+        
+        
+        
+        System.out.println("----------------- PRACTICA 2----------");
+        Producto p1 = new Producto("Teclado", 15.50, 20);
+        Producto p2 = new Producto("Mouse", 8.75, 35);
+
+        p1.mostrarInformacion();
+        p2.mostrarInformacion();
+
+        // Intento de guardar un dato inválido
+        p1.setPrecio(10);
+        p1.mostrarInformacion();
+    
     }
     
 }

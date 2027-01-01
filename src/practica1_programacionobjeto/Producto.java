@@ -8,7 +8,7 @@ package practica1_programacionobjeto;
  *
  * @author juan_
 **/
-    public class Producto {
+public class Producto {
     private String nombre;
     private double precio;
     private int stock;
@@ -49,5 +49,12 @@ package practica1_programacionobjeto;
         } else {
             System.out.println("Error: el stock no puede ser negativo.");
         }
+    }
+
+    public void mostrarInformacion() {
+        System.out.println("Producto: " + nombre);
+        System.out.println("Precio: $" + precio);
+        System.out.println("Stock: " + stock);
+        System.out.println();
     }
 }
